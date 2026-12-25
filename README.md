@@ -4,7 +4,7 @@
 The plain back sits at Z = 0. The body is 6.00 mm thick and the loop has a
 4.50 mm through-hole. Import in millimetres at 100% scale.
 
-<img src="keyring_front.png" alt="Front view of the orange keyring with four legs, two arms, two black square eyes and an open loop" width="360">
+![OpenSCAD views of the front, plain back, angled model and edge profile with eye and chamfer dimensions](views/keyring_views.png)
 
 ## Print settings
 
@@ -60,3 +60,18 @@ OpenSCAD 2026.12.25 reported Manifold `NoError` and zero warnings on export
 and reimport. Every mesh edge had an oppositely directed mate. The eye file
 contains both 4.2 mm squares at their assembled positions. The front view
 shows four legs, two arms, two eyes and an open loop. These are digital checks.
+
+## Views and hand comparison
+
+[Front](keyring_front.png) · [Back](views/keyring_back.png) ·
+[Angled close-up](views/keyring_angle.png) · [Dimensioned views](views/keyring_views.png)
+
+The 45 mm span covers about 53% of the illustrated 85 mm palm. The hand and
+keyring use the same millimetre scale in this view. Actual hand sizes vary.
+
+<img src="views/keyring_hand.png" alt="The keyring shown at scale on an illustrated palm 85 mm wide" width="530">
+
+Run `./views/render.sh` to regenerate the four presentation PNGs. The
+[scene](views/render.scad) calls the original `body()` and `eyes()` modules.
+The hand, labels and shadows appear only in the presentation. Use the STLs
+at the project root for printing.
